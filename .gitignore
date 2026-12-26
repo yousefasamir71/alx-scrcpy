@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# PyInstaller
+build/
+dist/
+*.manifest
+
+# Third-party scrcpy binaries (do not commit to Git)
+scrcpy/
+scrcpy-win64-*/
+scrcpy-*/
+
+# Temporary screenshots
+temp_screen.png
+*.tmp
+
+# IDEs & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
